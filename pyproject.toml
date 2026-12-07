@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rigi"
+version = "0.1.0"
+description = "Python tools built on esys-escript"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "Yunlong Lake Laboratory" },
+]
+# esys-escript is not available on PyPI; it must be installed separately
+# (see https://github.com/esys-escript/esys-escript) and is therefore not
+# listed in dependencies.
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
